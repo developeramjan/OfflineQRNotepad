@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- QR finder top-left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,28h18v18h-18zM32,32v10h10v-10zM35,35h4v4h-4z" />
+    <!-- QR finder top-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,28h18v18h-18zM66,32v10h10v-10zM69,35h4v4h-4z" />
+    <!-- QR finder bottom-left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,62h18v18h-18zM32,66v10h10v-10zM35,69h4v4h-4z" />
+    <!-- QR data & notepad check badge bottom-right -->
+    <path
+        android:fillColor="#CCFBF1"
+        android:pathData="M52,32h4v8h-4zM52,46h6v6h-6zM32,52h12v4h-12z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M71,59a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <path
+        android:fillColor="#064E3B"
+        android:pathData="M69.2,76.2 L64.5,71.5 L66.6,69.4 L69.2,72.0 L75.6,65.6 L77.7,67.7 Z" />
+</vector>
