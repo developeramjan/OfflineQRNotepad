@@ -96,7 +96,7 @@ fun QrGeneratorScreen(
             fontWeight = FontWeight.Bold
         )
         Text(
-            text = "কোড নেম: ডেভেলপার রমজান (developeramjan)",
+            text = "developeramjan",
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.primary,
             fontWeight = FontWeight.SemiBold

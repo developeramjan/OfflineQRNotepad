@@ -299,7 +299,7 @@ fun ScannerScreen(
                                 fontWeight = FontWeight.SemiBold
                             )
                             Text(
-                                text = "ডেভেলপার রমজান • developeramjan",
+                                text = "developeramjan",
                                 color = Color(0xFF99F6E4),
                                 fontSize = 10.sp
                             )

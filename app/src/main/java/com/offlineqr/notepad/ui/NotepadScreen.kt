@@ -156,7 +156,7 @@ fun NotepadScreen(
                         fontWeight = FontWeight.SemiBold
                     )
                     Text(
-                        text = "ডেভেলপার: সৈয়দ রমজান ইসলাম • কোড নেম: ডেভেলপার রমজান (developeramjan)",
+                        text = "developeramjan",
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
