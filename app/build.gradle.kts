@@ -19,6 +19,9 @@ android {
         vectorDrawables {
             useSupportLibrary = true
         }
+        buildConfigField("String", "DEVELOPER_NAME", "\"সৈয়দ রমজান ইসলাম\"")
+        buildConfigField("String", "DEVELOPER_CODENAME_BN", "\"ডেভেলপার রমজান\"")
+        buildConfigField("String", "DEVELOPER_CODENAME", "\"developeramjan\"")
     }
 
     buildTypes {
@@ -42,6 +45,7 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 
     packaging {

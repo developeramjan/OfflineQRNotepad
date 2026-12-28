@@ -291,12 +291,19 @@ fun ScannerScreen(
                                 .size(9.dp)
                                 .background(Color(0xFF34D399), CircleShape)
                         )
-                        Text(
-                            text = "অফলাইন • সেভ: ${NotepadFormatter.toBengaliDigits(entries.size)}টি",
-                            color = Color.White,
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.SemiBold
-                        )
+                        Column {
+                            Text(
+                                text = "অফলাইন • সেভ: ${NotepadFormatter.toBengaliDigits(entries.size)}টি",
+                                color = Color.White,
+                                fontSize = 13.sp,
+                                fontWeight = FontWeight.SemiBold
+                            )
+                            Text(
+                                text = "ডেভেলপার রমজান • developeramjan",
+                                color = Color(0xFF99F6E4),
+                                fontSize = 10.sp
+                            )
+                        }
                     }
                 }
 

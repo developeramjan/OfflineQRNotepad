@@ -96,6 +96,12 @@ fun QrGeneratorScreen(
             fontWeight = FontWeight.Bold
         )
         Text(
+            text = "কোড নেম: ডেভেলপার রমজান (developeramjan)",
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.primary,
+            fontWeight = FontWeight.SemiBold
+        )
+        Text(
             text = "যেকোনো লিংক, টেক্সট বা আপনার নোটপ্যাডের সিরিয়াল লিস্ট থেকে সম্পূর্ণ অফলাইনে QR কোড বানান।",
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant

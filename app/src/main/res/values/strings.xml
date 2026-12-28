@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">অফলাইন QR নোটপ্যাড</string>
+    <string name="developer_name">সৈয়দ রমজান ইসলাম</string>
+    <string name="developer_codename_bn">ডেভেলপার রমজান</string>
+    <string name="developer_codename">developeramjan</string>
 </resources>

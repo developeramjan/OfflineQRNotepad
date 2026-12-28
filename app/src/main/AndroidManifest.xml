@@ -28,6 +28,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.OfflineQRNotepad">
 
+        <meta-data
+            android:name="developer.name"
+            android:value="@string/developer_name" />
+        <meta-data
+            android:name="developer.codename_bn"
+            android:value="@string/developer_codename_bn" />
+        <meta-data
+            android:name="developer.codename"
+            android:value="@string/developer_codename" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
